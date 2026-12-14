@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Online Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>QuizMaster</h1>
+            <p>Test Your Knowledge</p>
+        </header>
+
+        <main>
+
+            <!-- Welcome Section -->
+            <section id="welcome" class="panel">
+                <h2>Welcome to QuizMaster!</h2>
+                <p>Enter your name and select a category.</p>
+
+                <input type="text" id="studentName"
+                       placeholder="Enter your name">
+
+                <select id="category">
+                    <option value="">Select Category</option>
+                </select>
+
+                <button id="startBtn" onclick="startQuiz()">
+                    Start Quiz
+                </button>
+            </section>
+
+            <!-- Quiz Section -->
+            <section id="quiz" class="panel hidden">
+
+                <div class="quiz-info">
+                    <span id="questionNumber">Question 1</span>
+                    <span id="timer">30 seconds</span>
+                </div>
+
+                <div class="progress">
+                    <div id="progressBar"></div>
+                </div>
+
+                <h2 id="questionText">Question appears here</h2>
+
+                <div id="options" class="options"></div>
+
+                <button id="nextBtn" onclick="nextQuestion()">
+                    Next Question
+                </button>
+
+            </section>
+
+            <!-- Result Section -->
+            <section id="result" class="panel hidden">
+                <h2>Quiz Completed!</h2>
+
+                <p id="resultName"></p>
+                <h3 id="score"></h3>
+                <p id="percentage"></p>
+
+                <button onclick="resetApp()">
+                    Try Again
+                </button>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 QuizMaster | All Rights Reserved</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

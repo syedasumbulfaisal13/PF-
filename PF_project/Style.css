@@ -1,0 +1,154 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #101827;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+    header h1 {
+        color: #e6bd63;
+        font-size: 42px;
+        letter-spacing: 2px;
+    }
+
+    header p {
+        color: #b8c0ce;
+        margin-top: 8px;
+    }
+
+.panel {
+    background: #1c293b;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #35445a;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+    .panel h2 {
+        color: #e6bd63;
+        margin-bottom: 15px;
+    }
+
+    .panel p {
+        color: #c4ccda;
+        margin-bottom: 20px;
+    }
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #526078;
+    border-radius: 8px;
+    background: #101827;
+    color: white;
+    font-size: 15px;
+}
+
+    input:focus, select:focus {
+        outline: 2px solid #e6bd63;
+    }
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: #e6bd63;
+    color: #101827;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    button:hover {
+        background: #f5d58d;
+        transform: translateY(-2px);
+    }
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    color: #e6bd63;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.progress {
+    height: 9px;
+    background: #35445a;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: #e6bd63;
+    transition: width 0.3s;
+}
+
+.options {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+    .options button {
+        background: #29384d;
+        color: white;
+        border: 1px solid #526078;
+        text-align: left;
+        margin: 0;
+    }
+
+        .options button:hover {
+            background: #3a4b64;
+        }
+
+        .options button:disabled {
+            cursor: not-allowed;
+            opacity: 0.8;
+        }
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    color: #8d9aad;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+}
